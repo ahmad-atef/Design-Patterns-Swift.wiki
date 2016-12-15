@@ -52,7 +52,7 @@ Then We create class for Circle.
     We want to Calculate the summation areas for this shapes and print it in JSON or HTML format.
 
 Single Responsibility Principle says that Each class has only One Job to perform.
-So we should now class for ONLY ONE JOB which is SUM THE AREAS OF INPUT SHAPES, and code the WHOLE CLASS based on that Principle.
+So we should now build a class for ONLY ONE JOB which is SUM THE AREAS OF INPUT SHAPES, and code the WHOLE CLASS based on that Principle, ONE JOB FOR ONE CLASS. [[[ SINGLE RESPONSIBILITY FOR THE CLASS ]]] 
 
         class AreaCalculator {
             
